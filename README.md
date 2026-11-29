@@ -2,11 +2,10 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F766E,100:1E293B&height=150&section=header&text=Ahmed%20Nasr&fontSize=44&fontColor=ffffff&desc=Data%20Science%20%C2%B7%20Machine%20Learning%20%C2%B7%20Analytics&descSize=17&descAlignY=80" width="100%" alt="Ahmed Nasr" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3200&pause=900&color=0F766E&center=true&vCenter=true&width=640&lines=Python+%C2%B7+SQL+%C2%B7+scikit-learn+%C2%B7+Power+BI;I+clean+the+data%2C+compare+the+models%2C+report+the+numbers;Open+to+Data+Science+%2F+ML+internships" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=0F766E&center=true&vCenter=true&width=780&lines=Python+%C2%B7+SQL+%C2%B7+scikit-learn+%C2%B7+Power+BI;I+clean+the+data%2C+compare+the+models%2C+report+the+numbers" alt="Typing SVG" />
 
 <br/>
 
-<img src="https://img.shields.io/badge/OPEN_TO-Data_Science_Internships-0F766E?style=for-the-badge" alt="Open to internships" />
 <img src="https://img.shields.io/badge/BASED_IN-Qalyub%2C_Egypt-1E293B?style=for-the-badge" alt="Location" />
 <img src="https://komarev.com/ghpvc/?username=ahmednasrai&style=for-the-badge&color=1E293B&label=PROFILE+VIEWS" alt="Profile views" />
 
@@ -81,16 +80,6 @@ ITIDA Python Fundamentals Camp · 2024
 <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
 
 </div>
-
----
-
-## 🔨 In progress
-
-- [x] Four end-to-end projects with documented READMEs
-- [x] NTI Machine Learning Scholarship
-- [x] NTI Data Analysis training — MySQL + Power BI
-- [ ] Deploy a model with FastAPI + Docker
-- [ ] **First Data Science internship** ← target: next 3 months
 
 ---
 

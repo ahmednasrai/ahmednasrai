@@ -1,82 +1,58 @@
-<h1 align="center">Hi 👋, I'm Ahmed Nasr</h1>
-
----
-
-<h3 align="center">💻 Data Analyst & Machine Learning Enthusiast</h3>
-
----
-
-## 🧑‍💼 About Me
-
-I'm a data-driven student with hands-on experience in data analysis, cleaning, visualization, and reporting using Python, Excel, SQL, and Power BI.  
-I completed the NTI Machine Learning Scholarship, where I worked on ML fundamentals, data preprocessing, model training, and evaluation.
-
----
-
-## 📬 Contact Me
-
-<a href="mailto:ahmed365j@gmail.com">
-  <img src="https://img.shields.io/badge/GMAIL-AHMED365J-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-<br>
-<a href="https://www.linkedin.com/in/ahmed-nasr-51b0242a4/">
-  <img src="https://img.shields.io/badge/LINKEDIN-AHMED%20NASR-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
----
-
-## 🚀 Skills
-
-### 📊 Data Analysis
-
-![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Excel](https://img.shields.io/badge/EXCEL-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![Power BI](https://img.shields.io/badge/POWER%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-
-### 🤖 Machine Learning
-
-![Pandas](https://img.shields.io/badge/PANDAS-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NUMPY-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/MATPLOTLIB-11557C?style=for-the-badge)
-![Scikit-learn](https://img.shields.io/badge/SCIKIT--LEARN-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-
-### 🧩 Other Tools
-
-![Git](https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)
-![Colab](https://img.shields.io/badge/GOOGLE%20COLAB-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
-
----
-
-## 🎓 Education & Training
-
-- **NTI – Machine Learning Scholarship**
-  - Machine Learning fundamentals and practical applications
-  - Data preprocessing, model training, and evaluation
-
----
-
-## 🌟 Featured Projects
-
-- 🛍️ **[US Retail Sales Analysis](https://github.com/ahmednasrai/us-retail-sales-analysis)** – Data analysis and insights on US retail sales.
-- 🎓 **[Student Performance](https://github.com/ahmednasrai/student_performance)** – Analysis and prediction of student performance.
-- 🏦 **[Bank Marketing](https://github.com/ahmednasrai/bank_marketing)** – Machine learning project on bank marketing campaign data.
-- 🏡 **[KC House Price Prediction](https://github.com/ahmednasrai/kc-house-price-prediction)** – Regression model for estimating house prices based on features.
-- 🎬 **[Netflix EDA](https://github.com/ahmednasrai/netflix-eda)** – Exploratory data analysis of Netflix titles and trends.
-
----
-
-## 📈 GitHub Stats
+<h1 align="center">Ahmed Nasr</h1>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ahmednasrai&show_icons=true&theme=radical" alt="Ahmed Nasr's GitHub Stats" />
+  <b>Data Science · Machine Learning · Analytics</b><br>
+  Information Systems student @ Benha University · Open to Data Science internships
 </p>
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmednasrai&layout=compact&theme=radical" alt="Most Used Languages" />
+  <a href="mailto:ahmed365j@gmail.com"><img src="https://img.shields.io/badge/EMAIL-ahmed365j@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/ahmed-nasr-51b0242a4"><img src="https://img.shields.io/badge/LINKEDIN-AHMED%20NASR-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://ahmednasrai.github.io/portfolio"><img src="https://img.shields.io/badge/PORTFOLIO-VIEW-1E293B?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 </p>
 
 ---
 
-<p align="center">💡 Turning Data into Insights 🚀</p>
-<p align="center">Thanks for visiting! 😊</p>
+### About
+
+I build data science projects end to end: cleaning the data, exploring it, training and
+comparing models, and reporting the result with numbers a non-technical reader can act on.
+
+Across four projects I have worked with **35,000+ records**, compared **15 regression models**,
+and reached **0.925 ROC-AUC** on classification and **0.989 R²** on regression, both on held-out
+test sets. I also design relational schemas in MySQL and build Power BI dashboards on top of them.
+
+---
+
+### Featured projects
+
+| Project | What it does | Result |
+| --- | --- | --- |
+| **[Bank Marketing](https://github.com/ahmednasrai/bank_marketing)** | SVM (RBF) pipeline on 8,912 campaign records to predict term-deposit subscriptions | 85.5% accuracy · 0.925 ROC-AUC · 83% recall |
+| **[Student Performance](https://github.com/ahmednasrai/student_performance)** | Benchmarked 15 regression models on 9,868 records | SVR · R² 0.9886 · MAE 1.65 |
+| **[US Retail Sales](https://github.com/ahmednasrai/us-retail-sales-analysis)** | Four years of order lines analysed for growth, seasonality and product mix | $2.26M revenue · 4,922 orders · +50.6% growth |
+| **[Vehicle Analysis](https://github.com/ahmednasrai/vehicle-analysis)** | 5-table MySQL schema (4 FKs) with a cleaning layer and a Power BI dashboard | Schema · SQL · Power BI · ERD |
+
+---
+
+### Toolbox
+
+| | |
+| --- | --- |
+| **Languages & data** | Python · SQL · Pandas · NumPy · Excel |
+| **Machine learning** | scikit-learn · XGBoost · LightGBM · TensorFlow/Keras |
+| **Visualization** | Matplotlib · Seaborn · Power BI |
+| **Tools** | Jupyter · Git / GitHub · FastAPI |
+
+---
+
+### Education & training
+
+- **B.Sc. Information Systems** — Faculty of Computers and Artificial Intelligence, Benha University · 2023 – 2027 (expected) · GPA 3.0/4.0
+- **Machine Learning Scholarship** — National Telecommunication Institute (NTI) · Oct 2026 – present · 10 applied ML tasks
+- **Data Analysis Training** — National Telecommunication Institute (NTI) · Jul – Aug 2025 · SQL + Power BI
+- **Python Fundamentals Camp** — ITIDA · Nov – Dec 2024
+
+---
+
+<p align="center"><i>Open to Data Science, Machine Learning and Data Analyst internships.</i></p>

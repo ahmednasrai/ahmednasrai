@@ -1,105 +1,82 @@
-Hi 👋, I'm Ahmed Nasr
+<h1 align="center">Hi 👋, I'm Ahmed Nasr</h1>
 
-📊 Data Science & Machine Learning Enthusiast
+---
 
-🧑‍💻 Computer Science Student at Benha University
+<h3 align="center">💻 Data Analyst & Machine Learning Enthusiast</h3>
 
-🧑‍💼 About Me
+---
 
-I'm a Computer Science student passionate about Data Science, Machine Learning, and turning data into meaningful insights.
+## 🧑‍💼 About Me
 
-I enjoy exploring datasets, building predictive models, and solving real-world problems using Python and data-driven techniques.
+I'm a data-driven student with hands-on experience in data analysis, cleaning, visualization, and reporting using Python, Excel, SQL, and Power BI.  
+I completed the NTI Machine Learning Scholarship, where I worked on ML fundamentals, data preprocessing, model training, and evaluation.
 
-- 📊 Interested in Data Analysis and Machine Learning
-- 🐍 Working with Python, SQL, and Data Science libraries
-- 🤖 Building and evaluating Machine Learning models
-- 📈 Always learning and improving my technical skills
+---
 
-📬 Contact Me
+## 📬 Contact Me
 
-<div align="left">
-<a href="https://www.linkedin.com/in/ahmed-nasr-51b0242a4/">
-<img src="https://img.shields.io/badge/LinkedIn-Ahmed_Nasr-blue?style=for-the-badge&logo=linkedin" />
-</a>
 <a href="mailto:ahmed365j@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-Contact_Me-red?style=for-the-badge&logo=gmail" />
+  <img src="https://img.shields.io/badge/GMAIL-AHMED365J-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
-<a href="https://github.com/ahmednasrai">
-<img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
+<br>
+<a href="https://www.linkedin.com/in/ahmed-nasr-51b0242a4/">
+  <img src="https://img.shields.io/badge/LINKEDIN-AHMED%20NASR-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
-</div>---
-
-🚀 Skills
-
-📊 Data Analysis
-
-- Python, Pandas, NumPy
-- Excel, Power Query
-- SQL
-- Power BI, Matplotlib, Seaborn
-
-🤖 Machine Learning
-
-- Scikit-learn
-- Regression & Classification
-- Data Preprocessing
-- Feature Engineering
-- Model Evaluation
-
-🧠 Deep Learning
-
-- TensorFlow
-- Keras
-- Neural Networks
-
-👨‍💻 Tools & Technologies
-
-- Jupyter Notebook
-- Google Colab
-- Git & GitHub
 
 ---
 
-🌟 Featured Projects
+## 🚀 Skills
 
-- 📊 "US Retail Sales Analysis" (https://github.com/ahmednasrai/us-retail-sales-analysis) – Exploratory Data Analysis and business insights from retail sales data.
-- 🎓 "Student Performance Prediction" (https://github.com/ahmednasrai/student_performance) – Machine Learning models for predicting student performance.
-- 🏦 "Bank Marketing" (https://github.com/ahmednasrai/bank_marketing) – Classification and analysis of bank marketing campaign data.
-- 🏠 "House Price Prediction" (https://github.com/ahmednasrai/kc-house-price-prediction) – Regression models for house price prediction.
-- 🎬 "Netflix EDA" (https://github.com/ahmednasrai/netflix-eda) – Exploring Netflix data and discovering content insights.
+### 📊 Data Analysis
 
----
+![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Excel](https://img.shields.io/badge/EXCEL-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Power BI](https://img.shields.io/badge/POWER%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 
-🎓 Training & Learning
+### 🤖 Machine Learning & Deep Learning
 
-- NTI – Data Analysis Training
-  
-  - Data Analysis using Python, Excel, SQL, and Power BI.
-  - Data cleaning, visualization, and reporting.
+![TensorFlow](https://img.shields.io/badge/TENSORFLOW-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/KERAS-D00000?style=for-the-badge&logo=keras&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OPENCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![YOLO](https://img.shields.io/badge/ULTRALYTICS%20YOLO-00FFFF?style=for-the-badge&logo=yolo&logoColor=black)
 
-- NTI – Machine Learning Scholarship
-  
-  - Machine Learning fundamentals and practical applications.
-  - Data preprocessing, model training, and evaluation.
+### 🧩 Other Tools
 
----
-
-📈 GitHub Stats
-
-<div align="center"><img src="https://github-readme-stats.vercel.app/api?username=ahmednasrai&show_icons=true&theme=tokyonight&hide_border=true" width="49%" /><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmednasrai&layout=compact&theme=tokyonight&hide_border=true" width="49%" /><img src="https://streak-stats.demolab.com?user=ahmednasrai&theme=tokyonight&hide_border=true" width="70%" /></div>---
-
-🚀 Explore My Projects
-
-🔹 "Data Analysis" (https://github.com/ahmednasrai?tab=repositories)
-
-🔹 "Machine Learning" (https://github.com/ahmednasrai?tab=repositories)
-
-🔹 "Deep Learning" (https://github.com/ahmednasrai?tab=repositories)
+![Git](https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)
+![Colab](https://img.shields.io/badge/GOOGLE%20COLAB-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
 
 ---
 
-<div align="center">💡 Turning Data into Insights 🚀
+## 🎓 Education & Training
 
-Thanks for visiting! 😊
+- **NTI – Machine Learning Scholarship**
+  - Machine Learning fundamentals and practical applications
+  - Data preprocessing, model training, and evaluation
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=36BCF7&height=100&section=footer" width="100%" /></div>
+---
+
+## 🌟 Featured Projects
+
+- 🏦 **[Bank Marketing](https://github.com/ahmednasrai/bank_marketing)** – Machine learning project on bank marketing campaign data.
+- 🦟 **[CNN Malaria Classification](https://github.com/ahmednasrai/cnn_malaria_classification)** – CNN model for classifying malaria cell images.
+- 🎓 **[Student Performance](https://github.com/ahmednasrai/student_performance)** – Analysis and prediction of student performance.
+- 🛍️ **[US Retail Sales Analysis](https://github.com/ahmednasrai/us-retail-sales-analysis)** – Data analysis and insights on US retail sales.
+- 🚗 **[Vehicle Detection and Counting](https://github.com/ahmednasrai/vehicle-detection-and-counting)** – Computer vision project for detecting and counting vehicles.
+
+---
+
+## 📈 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ahmednasrai&show_icons=true&theme=radical&hide_border=false" alt="Ahmed Nasr's GitHub Stats" />
+</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmednasrai&layout=compact&theme=radical&hide_border=false" alt="Most Used Languages" />
+</p>
+
+---
+
+<p align="center">💡 Turning Data into Insights 🚀</p>
+<p align="center">Thanks for visiting! 😊</p>

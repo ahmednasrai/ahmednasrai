@@ -1,94 +1,105 @@
+Hi 👋, I'm Ahmed Nasr
 
-<div align="center">
+📊 Data Science & Machine Learning Enthusiast
 
-# Ahmed Nasr
+🧑‍💻 Computer Science Student at Benha University
 
-### Data Science | Machine Learning
+🧑‍💼 About Me
 
-Building data-driven solutions through Python, data analysis, and machine learning.
+I'm a Computer Science student passionate about Data Science, Machine Learning, and turning data into meaningful insights.
 
-[GitHub](https://github.com/ahmednasrai) • [LinkedIn](https://www.linkedin.com/in/ahmed-nasr-51b0242a4/) • [Email](mailto:ahmed365j@gmail.com)
+I enjoy exploring datasets, building predictive models, and solving real-world problems using Python and data-driven techniques.
 
-</div>
+- 📊 Interested in Data Analysis and Machine Learning
+- 🐍 Working with Python, SQL, and Data Science libraries
+- 🤖 Building and evaluating Machine Learning models
+- 📈 Always learning and improving my technical skills
 
----
+📬 Contact Me
 
-## About Me
+<div align="left">
+<a href="https://www.linkedin.com/in/ahmed-nasr-51b0242a4/">
+<img src="https://img.shields.io/badge/LinkedIn-Ahmed_Nasr-blue?style=for-the-badge&logo=linkedin" />
+</a>
+<a href="mailto:ahmed365j@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Contact_Me-red?style=for-the-badge&logo=gmail" />
+</a>
+<a href="https://github.com/ahmednasrai">
+<img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
+</a>
+</div>---
 
-I'm a Computer Science student at Benha University, interested in Data Science and Machine Learning.
+🚀 Skills
 
-I enjoy exploring datasets, extracting meaningful insights, and building predictive models to solve real-world problems.
+📊 Data Analysis
 
-Currently focusing on:
-- Data Analysis and Exploratory Data Analysis (EDA)
-- Python, Pandas, and NumPy
-- SQL and Data Management
-- Machine Learning and Model Evaluation
-- Data Visualization
+- Python, Pandas, NumPy
+- Excel, Power Query
+- SQL
+- Power BI, Matplotlib, Seaborn
 
-## Technical Skills
+🤖 Machine Learning
 
-**Programming:** Python, SQL
+- Scikit-learn
+- Regression & Classification
+- Data Preprocessing
+- Feature Engineering
+- Model Evaluation
 
-**Data Analysis:** Pandas, NumPy, Excel
+🧠 Deep Learning
 
-**Visualization:** Matplotlib, Seaborn, Power BI
+- TensorFlow
+- Keras
+- Neural Networks
 
-**Machine Learning:** Scikit-learn, Regression, Classification, Model Evaluation
+👨‍💻 Tools & Technologies
 
-**Deep Learning:** TensorFlow, Keras
-
-**Tools:** Jupyter Notebook, Google Colab, Git, GitHub
-
-## Featured Projects
-
-### 1. US Retail Sales Analysis
-Business-focused exploratory data analysis of US retail sales data, identifying sales trends, customer patterns, and regional insights.
-
-**Technologies:** Python, Pandas, Matplotlib, Seaborn
-
-[View Project](https://github.com/ahmednasrai/us-retail-sales-analysis)
-
-### 2. Student Performance Prediction
-A machine learning regression project exploring student performance and comparing predictive models using evaluation metrics.
-
-**Technologies:** Python, Pandas, Scikit-learn, Gradio
-
-[View Project](https://github.com/ahmednasrai/student_performance)
-
-### 3. Bank Marketing Prediction
-A classification project predicting customer subscription to term deposits using machine learning techniques.
-
-**Technologies:** Python, Pandas, Scikit-learn, SVM
-
-[View Project](https://github.com/ahmednasrai/bank_marketing)
-
-### 4. KC House Price Prediction
-A regression project exploring housing features and predicting property prices, with a Streamlit application.
-
-**Technologies:** Python, Pandas, Scikit-learn, Streamlit
-
-[View Project](https://github.com/ahmednasrai/kc-house-price-prediction)
-
-### 5. Netflix Titles EDA
-An exploratory analysis of Netflix movies and TV shows, investigating content distribution, release years, countries, and genres.
-
-**Technologies:** Python, Pandas, Matplotlib, Seaborn
-
-[View Project](https://github.com/ahmednasrai/netflix-eda)
+- Jupyter Notebook
+- Google Colab
+- Git & GitHub
 
 ---
 
-## Training & Experience
+🌟 Featured Projects
 
-**NTI – Data Analysis Training**
-
-Practical training in data analysis, covering Python, Excel, SQL, Power BI, data preparation, and analytical workflows.
+- 📊 "US Retail Sales Analysis" (https://github.com/ahmednasrai/us-retail-sales-analysis) – Exploratory Data Analysis and business insights from retail sales data.
+- 🎓 "Student Performance Prediction" (https://github.com/ahmednasrai/student_performance) – Machine Learning models for predicting student performance.
+- 🏦 "Bank Marketing" (https://github.com/ahmednasrai/bank_marketing) – Classification and analysis of bank marketing campaign data.
+- 🏠 "House Price Prediction" (https://github.com/ahmednasrai/kc-house-price-prediction) – Regression models for house price prediction.
+- 🎬 "Netflix EDA" (https://github.com/ahmednasrai/netflix-eda) – Exploring Netflix data and discovering content insights.
 
 ---
 
-## Connect With Me
+🎓 Training & Learning
 
-- [LinkedIn](https://www.linkedin.com/in/ahmed-nasr-51b0242a4/)
-- [GitHub](https://github.com/ahmednasrai)
-- [Email](mailto:ahmed365j@gmail.com)
+- NTI – Data Analysis Training
+  
+  - Data Analysis using Python, Excel, SQL, and Power BI.
+  - Data cleaning, visualization, and reporting.
+
+- NTI – Machine Learning Scholarship
+  
+  - Machine Learning fundamentals and practical applications.
+  - Data preprocessing, model training, and evaluation.
+
+---
+
+📈 GitHub Stats
+
+<div align="center"><img src="https://github-readme-stats.vercel.app/api?username=ahmednasrai&show_icons=true&theme=tokyonight&hide_border=true" width="49%" /><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmednasrai&layout=compact&theme=tokyonight&hide_border=true" width="49%" /><img src="https://streak-stats.demolab.com?user=ahmednasrai&theme=tokyonight&hide_border=true" width="70%" /></div>---
+
+🚀 Explore My Projects
+
+🔹 "Data Analysis" (https://github.com/ahmednasrai?tab=repositories)
+
+🔹 "Machine Learning" (https://github.com/ahmednasrai?tab=repositories)
+
+🔹 "Deep Learning" (https://github.com/ahmednasrai?tab=repositories)
+
+---
+
+<div align="center">💡 Turning Data into Insights 🚀
+
+Thanks for visiting! 😊
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=36BCF7&height=100&section=footer" width="100%" /></div>

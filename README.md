@@ -34,12 +34,12 @@ I completed the NTI Machine Learning Scholarship, where I worked on ML fundament
 ![Excel](https://img.shields.io/badge/EXCEL-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 ![Power BI](https://img.shields.io/badge/POWER%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 
-### 🤖 Machine Learning & Deep Learning
+### 🤖 Machine Learning
 
-![TensorFlow](https://img.shields.io/badge/TENSORFLOW-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/KERAS-D00000?style=for-the-badge&logo=keras&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OPENCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![YOLO](https://img.shields.io/badge/ULTRALYTICS%20YOLO-00FFFF?style=for-the-badge&logo=yolo&logoColor=black)
+![Pandas](https://img.shields.io/badge/PANDAS-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NUMPY-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/MATPLOTLIB-11557C?style=for-the-badge)
+![Scikit-learn](https://img.shields.io/badge/SCIKIT--LEARN-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 
 ### 🧩 Other Tools
 
@@ -59,21 +59,21 @@ I completed the NTI Machine Learning Scholarship, where I worked on ML fundament
 
 ## 🌟 Featured Projects
 
-- 🏦 **[Bank Marketing](https://github.com/ahmednasrai/bank_marketing)** – Machine learning project on bank marketing campaign data.
-- 🦟 **[CNN Malaria Classification](https://github.com/ahmednasrai/cnn_malaria_classification)** – CNN model for classifying malaria cell images.
-- 🎓 **[Student Performance](https://github.com/ahmednasrai/student_performance)** – Analysis and prediction of student performance.
 - 🛍️ **[US Retail Sales Analysis](https://github.com/ahmednasrai/us-retail-sales-analysis)** – Data analysis and insights on US retail sales.
-- 🚗 **[Vehicle Detection and Counting](https://github.com/ahmednasrai/vehicle-detection-and-counting)** – Computer vision project for detecting and counting vehicles.
+- 🎓 **[Student Performance](https://github.com/ahmednasrai/student_performance)** – Analysis and prediction of student performance.
+- 🏦 **[Bank Marketing](https://github.com/ahmednasrai/bank_marketing)** – Machine learning project on bank marketing campaign data.
+- 🏡 **[KC House Price Prediction](https://github.com/ahmednasrai/kc-house-price-prediction)** – Regression model for estimating house prices based on features.
+- 🎬 **[Netflix EDA](https://github.com/ahmednasrai/netflix-eda)** – Exploratory data analysis of Netflix titles and trends.
 
 ---
 
 ## 📈 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ahmednasrai&show_icons=true&theme=radical&hide_border=false" alt="Ahmed Nasr's GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=ahmednasrai&show_icons=true&theme=radical" alt="Ahmed Nasr's GitHub Stats" />
 </p>
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmednasrai&layout=compact&theme=radical&hide_border=false" alt="Most Used Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmednasrai&layout=compact&theme=radical" alt="Most Used Languages" />
 </p>
 
 ---

@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F766E,100:1E293B&height=150&section=header&text=Ahmed%20Nasr&fontSize=44&fontColor=ffffff&desc=Data%20Science%20%C2%B7%20Machine%20Learning%20%C2%B7%20Analytics&descSize=17&descAlignY=80" width="100%" alt="Ahmed Nasr" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F766E,100:1E293B&height=150&section=header&text=Ahmed%20Nasr&fontSize=44&fontColor=ffffff" width="100%" alt="Ahmed Nasr" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=0F766E&center=true&vCenter=true&width=780&lines=Python+%C2%B7+SQL+%C2%B7+scikit-learn+%C2%B7+Power+BI;I+clean+the+data%2C+compare+the+models%2C+report+the+numbers" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2600&pause=900&color=0F766E&center=true&vCenter=true&width=470&lines=Python+%C2%B7+SQL+%C2%B7+scikit-learn+%C2%B7+Power+BI;Clean+the+data+%C2%B7+Compare+the+models" alt="Typing SVG" />
 
 <br/>
 
